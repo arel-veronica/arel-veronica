@@ -26,12 +26,12 @@ I'm an ITB MBA graduate who has taught Business Education at UPI since 2020. I a
 > *Denyut dunia AI, dalam bahasa yang kamu paham.*
 - An agent-assisted newsroom: a Claude-powered editorial bot scores sources and drafts articles, then a human editor reviews and publishes every piece.
 - Transparent AI use: every AI-assisted article is labeled on its page.
-- 20+ articles across news, tools, AI & work, AI & life, and opinion, plus the weekly *Nadi Mingguan* newsletter.
+- 50+ articles across news, tools, AI & work, AI & life, and opinion, plus the weekly *Nadi Mingguan* newsletter.
 
 **🟢 Live**
 - 🧾 **[CekPajak UMKM](https://cekpajakumkm.veronicalabs.id)**: checks in two minutes whether an MSME can still use Indonesia's 0.5% final income tax rate (PP 20/2026).
 - 📊 **[Olah Data Statistika](https://ujiasumsi.my.id)**: six classical assumption tests in the browser, with explanations in Bahasa Indonesia and Word reports.
-- 🎓 **Kelas Agentic AI**: a beginner class on how AI agents work and how to use them, taught live.
+- 🎓 **[Kelas Agentic AI]((https://agentic.veronicalabs.id))**: a beginner class on how AI agents work and how to use them, taught live.
 
 **🧪 Prototypes & in-house tools**
 - 💺 **[Calik](https://calik.veronicalabs.id)**: event ticketing where buyers choose their own seat on a live seat map. *Calik* is Sundanese for "sit".
