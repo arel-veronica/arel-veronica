@@ -31,7 +31,7 @@ I'm an ITB MBA graduate who has taught Business Education at UPI since 2020. I a
 **🟢 Live**
 - 🧾 **[CekPajak UMKM](https://cekpajakumkm.veronicalabs.id)**: checks in two minutes whether an MSME can still use Indonesia's 0.5% final income tax rate (PP 20/2026).
 - 📊 **[Olah Data Statistika](https://ujiasumsi.my.id)**: six classical assumption tests in the browser, with explanations in Bahasa Indonesia and Word reports.
-- 🎓 **[Kelas Agentic AI]((https://agentic.veronicalabs.id))**: a beginner class on how AI agents work and how to use them, taught live.
+- 🎓 **[Kelas Agentic AI](https://agentic.veronicalabs.id)**: a beginner class on how AI agents work and how to use them, taught live.
 
 **🧪 Prototypes & in-house tools**
 - 💺 **[Calik](https://calik.veronicalabs.id)**: event ticketing where buyers choose their own seat on a live seat map. *Calik* is Sundanese for "sit".
